@@ -1,0 +1,19 @@
+{
+  "name": "@llm-gate/service",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./*": "./src/*"
+  },
+  "dependencies": {
+    "@llm-gate/global": "workspace:*",
+    "bcryptjs": "^3.0.2",
+    "mongoose": "^8.16.1",
+    "zod": "^3.25.67"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  }
+}

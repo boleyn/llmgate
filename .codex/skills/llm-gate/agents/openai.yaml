@@ -1,0 +1,4 @@
+interface:
+  display_name: "LLM Gate"
+  short_description: "Build the LLM Gate gateway and admin console"
+  default_prompt: "Use $llm-gate to implement or refine the LLM gateway, quota, auth, and admin console."

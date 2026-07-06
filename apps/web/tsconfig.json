@@ -1,0 +1,18 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "plugins": [{ "name": "next" }],
+    "paths": {
+      "@/*": ["./*"],
+      "@llm-gate/global": ["../../packages/global/src/index.ts"],
+      "@llm-gate/global/*": ["../../packages/global/src/*"],
+      "@llm-gate/service": ["../../packages/service/src/index.ts"],
+      "@llm-gate/service/*": ["../../packages/service/src/*"],
+      "@llm-gate/ui": ["../../packages/web/src/index.ts"],
+      "@llm-gate/ui/*": ["../../packages/web/src/*"]
+    }
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}
